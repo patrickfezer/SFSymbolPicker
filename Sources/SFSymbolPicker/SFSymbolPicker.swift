@@ -1,3 +1,17 @@
+// ============================================================================
+// Name         :   SFSymbolPicker
+// Description  :   SwiftUI Layout to pick SFSymbols
+// Author       :   Patrick Fezer
+// Created      :   06.03.2026
+// Version      :   1.0.0
+// ============================================================================
+// CHANGE HISTORY
+// ----------------------------------------------------------------------------
+// Version  | Date       | Author        | Description
+// ---------|------------|---------------|-------------------------------------
+// 1.0.0    | 06.03.2026 | P. Fezer      | Initial release
+// ============================================================================
+
 import SwiftUI
 
 public struct SFSymbolPicker<ToolbarItems: ToolbarContent>: View {

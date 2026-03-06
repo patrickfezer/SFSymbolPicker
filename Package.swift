@@ -1,5 +1,19 @@
+// ============================================================================
+// Name         :   Package
+// Description  :   Package definitions
+// Author       :   Patrick Fezer
+// Created      :   06.03.2026
+// Version      :   1.0.0
+// ============================================================================
+// CHANGE HISTORY
+// ----------------------------------------------------------------------------
+// Version  | Date       | Author        | Description
+// ---------|------------|---------------|-------------------------------------
+// 1.0.0    | 06.03.2026 | P. Fezer      | Initial release
+// ============================================================================
+
 // swift-tools-version: 6.1
-// The swift-tools-version declares the minimum version of Swift required to build this package.
+// The swift-tools-version declares the minimum version of Swiftrequired to build this package.
 
 import PackageDescription
 
