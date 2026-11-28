@@ -30,6 +30,11 @@ A customizable SwiftUI view that lets users pick SF Symbols, categorized by them
    ```
 4. Choose the latest version and add it to your target
 
+### Requirements
+
+- iOS 18 or later
+- Swift 6.1 (Xcode 16.3 or later)
+
 ### Import
 
 At the top of any Swift file where you want to use the picker:

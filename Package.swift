@@ -10,6 +10,7 @@
 // Version  | Date       | Author        | Description
 // ---------|------------|---------------|-------------------------------------
 // 1.0.0    | 06.03.2026 | P. Fezer      | Initial release
+// 1.0.4    | 28.11.2026 | P. Fezer      | Minimum deployment target iOS 18
 // ============================================================================
 
 // swift-tools-version: 6.1
@@ -19,7 +20,7 @@ import PackageDescription
 
 let package = Package(
     name: "SFSymbolPicker",
-    platforms: [.iOS(.v16)],
+    platforms: [.iOS(.v18)],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
